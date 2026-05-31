@@ -26,7 +26,7 @@ A modern and responsive CPI Calculator built using HTML, CSS, and JavaScript.
 
 ## 🌐 Live Demo
 
-Coming Soon...
+ https://mohithub123.github.io/cpi-calculator/
 
 ## 👨‍💻 Author
 
