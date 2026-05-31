@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart CPI Calculator | Mohit Chandravanshi</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+  <h1>🎓 Smart CPI Calculator</h1>
+
+<p class="subtitle">
+  Calculate, Track & Plan Your Academic Performance
+</p>
+    <div class="box">
+
+      <label>📚 Select Number of Semesters</label>
+
+      <select id="semesterCount" onchange="generateInputs()">
+        <option value="">Choose</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+      </select>
+
+      <div id="spiInputs"></div>
+
+<button onclick="calculateCPI()">
+  Calculate My CPI
+</button>
+
+      <h2 id="result">
+  🎯 CPI: 0.00
+</h2>
+      <hr>
+
+<h3>🚀 Target CPI Planner</h3>
+
+<input type="number" id="targetCPI"
+placeholder="Enter Your Target CPI (e.g. 8.5)">
+
+<button onclick="calculateRequiredSPI()">
+  Find Required SPI
+</button>
+
+<p id="requiredResult"></p>
+    </div>
+
+<footer>
+  © 2026 Mohit Chandravanshi | Smart CPI Calculator 🚀
+</footer>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
